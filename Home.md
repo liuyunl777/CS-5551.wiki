@@ -1,6 +1,6 @@
 # Welcome to the CS-5551 assignment wiki!
 
-* lab 01 link :
+* lab 01 link :https://github.com/liuyunl777/assignment-01/wiki/CS-5551-lab-1
 * lab 02 link :
 * lab 03 link :
 * lab 04 link :
