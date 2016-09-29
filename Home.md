@@ -4,7 +4,7 @@
 * lab 02 link :[lab 02 page](https://github.com/liuyunl777/assignment-01/wiki/CS-5551-lab-2)
 * lab 03 link :[lab 03 page](https://github.com/liuyunl777/assignment-01/wiki/CS-5551-lab-3)
 * lab 04 link :[lab 04 page](https://github.com/liuyunl777/assignment-01/wiki/CS-5551-lab-4)
-* lab 05 link :
+* lab 05 link :[lab 05 page](https://github.com/liuyunl777/assignment-01/wiki/CS-5551-lab-5)
 * lab 06 link :
 * lab 07 link :
 * lab 08 link :
