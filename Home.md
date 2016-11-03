@@ -9,4 +9,4 @@
 * lab 07 link :[lab 07 page](https://github.com/liuyunl777/assignment-01/wiki/CS-5551-lab-7)
 * lab 08 link :[lab 08 page](https://github.com/liuyunl777/assignment-01/wiki/CS-5551-lab-8)
 * lab 09 link :[lab 09 page](https://github.com/liuyunl777/assignment-01/wiki/CS-5551-lab-9)
-* lab 10 link :
+* lab 10 link :[lab 10 page](https://github.com/liuyunl777/assignment-01/wiki/CS-5551-lab-10)
